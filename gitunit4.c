@@ -45,6 +45,21 @@ int main()
     printf("Total: %.2f\n", total);
     printf("Average: %.2f\n", total / 3);
 
+/*
+Example input: roll number 101, name Ankit, marks 80, 90, 85.
+Enter roll number: 101
+Enter name (one word): Ankit
+Enter marks for subject 1: 80
+Enter marks for subject 2: 90
+Enter marks for subject 3: 85
+
+Roll number: 101
+Name: Ankit
+Marks: 80.00, 90.00, 85.00
+Total: 255.00
+Average: 85.00
+*/
+    
 // 2. Write a program to define a union containing an integer, a float, and a character, and demonstrate how memory is shared among its members. 
 
  union Data data;
@@ -58,6 +73,15 @@ int main()
 
     data.decimal = 3.5f;  // This reuses the same memory
     printf("Float value stored: %.1f\n", data.decimal);
+
+/*
+Address of integer member: 000000...
+Address of float member:   000000...
+Address of character member: 000000...
+
+Integer value stored: 25
+Float value stored: 3.5
+*/
 
 // 3. Write a program to accept the details of N employees using an array of structures and display the stored employee information. 
 
@@ -95,3 +119,16 @@ int main()
 
     return 0;
 }
+
+/*
+Example input: one employee, ID 1, name Ankit, salary 25000.
+How many employees (1–100)? 1
+
+Employee 1
+Enter ID: 1
+Enter name (one word): Ankit
+Enter salary: 25000
+
+Employee details:
+ID: 1, Name: Ankit, Salary: 25000.00
+*/
