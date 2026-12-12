@@ -24,6 +24,19 @@ int main()
     printf("Value: %d\n", *ptr);
     printf("Address stored in pointer: %p\n", (void *)ptr);
 
+    /*
+The exact address varies each time the program runs. Example output:
+
+Using the variable:
+Value: 25
+Address: 000000A1F4BFF8
+
+Using the pointer:
+Value: 25
+Address stored in pointer: 000000A1F4BFF8
+    
+    */
+
     
 // 2. Write a program to declare a double pointer and display the values stored in the variable, pointer, and double pointer. 
 
@@ -36,7 +49,11 @@ int main()
     printf("Value through pointer: %d\n", *ptrr);
     printf("Value through double pointer: %d\n", **doublePtr);
 
-    
+    /*
+Value in variable: 25
+Value through pointer: 25
+Value through double pointer: 25
+    */
 
 // 3. Write a program to exchange the values of two variables using call by reference. 
 
@@ -53,3 +70,9 @@ int main()
    
     return 0;
 }
+
+/*
+Before swap: first = 10, second = 20
+After swap:  first = 20, second = 10
+
+*/
