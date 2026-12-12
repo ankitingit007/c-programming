@@ -71,17 +71,41 @@ printf("I am %d years old.\n",age);
 printf("My current semester is %d. \n", semester);
 printf("My passing year is %d.\n\n\n\n",passingyear);
 
+    /*
+    For example, with sample inputs like Ankit, first, MIT_ADT, BTech, cricket, Pune, 85.5, 90, roll number 101, age 20, semester 3, and passing year 2028, the details section would look like:
+
+   ----------------------------------------------------------STUDENT DETAILS----------------------------------------------------------
+
+My name is Ankit.
+I am first year BTech student, studying in MIT_ADT college.
+My hobby is to play cricket.
+My hometown is Pune.
+I got 85.50 percentage in 10th board and 90.00 in 12th board.
+My roll number in college is 101.
+I am 20 years old.
+My current semester is 3.
+My passing year is 2028.
+    
+    */
+
   // 2. answer..................... 
 
   float radius;
 
 
   printf("Enter the radius for which we have to find the area of circle :- ");
-  scanf("%.2f",&radius);
+  scanf("%f",&radius);
 
   float area = 3.14*radius*radius;
 
   printf("Area of circle is %.2f", area);
+
+    /*
+The output depends on the radius you enter. For example, if you enter 5:
+    
+Enter the radius for which we have to find the area of circle: 5
+Area of circle is 78.50
+    */
 
   // 3. answer.............................
 
@@ -106,3 +130,11 @@ printf("My passing year is %d.\n\n\n\n",passingyear);
 return 0 ;
 
 }
+
+/*
+The output depends on the three numbers entered. For example, if you enter 10, 20, and 30:
+Enter the value of first number 'a' :- 10
+Enter the value of second number 'b' :- 20
+Enter the value of third number 'c' :- 30
+Average of three numbers a,b,c desired by you is 20.00 
+*/
