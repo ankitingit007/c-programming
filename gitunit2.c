@@ -27,6 +27,14 @@ int main()
 
     printf("(a+b-c)*b = %d\n\n",random_calculation);
 
+    /*
+For example, if you enter a = 10, b = 10, and c = 5:
+Enter the value of 'a' :- 10
+Enter the value of 'b' :- 10
+Enter the value of 'c' :- 5
+(a+b-c)*b = 150
+  */
+    
 // the output will be proper ans....as we have arranged every thing in priority...() > *, \ , % > +,- > .......at the same prority level output works from left to right.
 
 
@@ -45,6 +53,14 @@ if(number % 2 == 0)
 else{
     printf("\nThe number you have entered is 'Odd'.\n\n");
 }
+
+    /*
+    
+The output depends on the number entered. For example, if you enter 7:
+Enter the integer to be checked wheather it is even or odd :- 7
+
+The number you have entered is 'Odd'.
+   */
 
 // 3. answer............................
 
@@ -73,3 +89,10 @@ printf("\nNumber you have entered is 'Positive'.\n\n");
 
 return 0;
 }
+
+/*
+The output depends on the number entered. For example, if you enter -4:
+Enter the number to be checked wheather it is positive or negative or zero :- -4
+
+Number you have entered is 'Negative'.
+*/
